@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "Initial commit: Hello Cloud"
+git branch -M main
+git remote add origin https://github.com/<COBBYLINA>/<repo-namemyfinalproject>.git
+git push -u origin main
+
